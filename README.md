@@ -25,8 +25,8 @@ MSc Statistics student at ETH Zürich, interested in reinforcement learning for 
 
 ### 🛠️ Projects in this repository
 
-- **Brain age prediction** ([code](BrainAgePrediction/BrainAgePrediction.ipynb), [write-up](https://szekerbalazs.github.io/projects/5_brain_age/)): stacking ensemble regression on MRI-derived features, ranked 13th of 150 teams
-- **Heart-rhythm classification** ([code](ECGAnalysis/ECGAnalysis.py), [write-up](https://szekerbalazs.github.io/projects/6_ecg_classification/)): CNN–BiLSTM classifier for ECG signals, ranked 14th of 131 participants
+- **Brain age prediction** ([code](BrainAgePrediction/BrainAgePrediction.ipynb), [write-up](https://szekerbalazs.github.io/projects/brain_age/)): stacking ensemble regression on MRI-derived features, ranked 13th of 150 teams
+- **Heart-rhythm classification** ([code](ECGAnalysis/ECGAnalysis.py), [write-up](https://szekerbalazs.github.io/projects/ecg_classification/)): CNN–BiLSTM classifier for ECG signals, ranked 14th of 131 participants
 
 More projects are on my [website](https://szekerbalazs.github.io/projects/).
 
